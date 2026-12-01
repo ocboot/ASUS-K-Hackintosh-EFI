@@ -1,0 +1,35 @@
+{
+  "repo": "ASUS-K-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS K",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS K (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/K/K45 Series",
+      "slug": "asus-k45-series-efi",
+      "title_en": "ASUS K45 Series",
+      "folder": "ASUS-K45-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/K/K46 Series",
+      "slug": "asus-k46-series-efi",
+      "title_en": "ASUS K46 Series",
+      "folder": "ASUS-K46-Series",
+      "version": "1.0.8"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+安装前必须先把BIOS升级到最新版本：K45VMAS234
+在BIOS中有easy flash工具，选择U盘中的bios固件然后刷新BIOS.
+
+Before installation, you must first upgrade the BIOS to the latest version: K45VMAS234.
+In the BIOS, there is an Easy Flash tool. Select the BIOS firmware from the USB drive and then refresh the BIOS.
