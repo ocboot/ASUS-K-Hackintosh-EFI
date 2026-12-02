@@ -1,42 +1,35 @@
-# ASUS K — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="ASUS K Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-2-green.svg)](https://ocboot.com)
+<h1 align="center">ASUS K — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **ASUS K** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>ASUS K</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **ASUS K45 Series** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases/download/latest/ASUS-K45-Series-EFI.7z) · [Details](https://ocboot.com/asus-k45-series-efi/) |
-| **ASUS K46 Series** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases/download/latest/ASUS-K46-Series-EFI.7z) · [Details](https://ocboot.com/asus-k46-series-efi/) |
+- **ASUS K45 Series** — [EFI Download](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases/download/latest/ASUS-K45-Series-EFI.7z) · [Details](https://ocboot.com/asus-k45-series-efi/)
+- **ASUS K46 Series** — [EFI Download](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases/download/latest/ASUS-K46-Series-EFI.7z) · [Details](https://ocboot.com/asus-k46-series-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### ASUS K45 Series
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Older laptops are actually harder to Hackintosh nowadays. First, do not replace the display panel, or macOS will fail to boot/install.
+## Disclaimer
 
-The 3rd-gen CPU only supports up to macOS 10.15.7; newer versions are unsupported and perform poorly even if forced.
-
-The stock AR9485 Wi-Fi card is unsupported; replacing it with an Intel or OOB Broadcom Wi-Fi card is recommended.
-
-One USB port does not work.
-
-### ASUS K46 Series
-
-Supports up to macOS Catalina 10.15. The Wi-Fi card has been replaced with an OOB Broadcom card, as the stock card is unsupported.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
