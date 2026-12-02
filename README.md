@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **ASUS K45 Series** — [EFI Download](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases/download/latest/ASUS-K45-Series-EFI.7z) · [Details](https://ocboot.com/asus-k45-series-efi/)
-- **ASUS K46 Series** — [EFI Download](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases/download/latest/ASUS-K46-Series-EFI.7z) · [Details](https://ocboot.com/asus-k46-series-efi/)
+- **ASUS K45 Series** — [EFI Download](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases/download/latest/ASUS-K45-Series-EFI.7z) · [Details](https://ocboot.com/asus-k45-series-hackintosh-efi/)
+- **ASUS K46 Series** — [EFI Download](https://github.com/ocboot/ASUS-K-Hackintosh-EFI/releases/download/latest/ASUS-K46-Series-EFI.7z) · [Details](https://ocboot.com/asus-k46-series-hackintosh-efi/)
 
 ## Installation Guide
 
